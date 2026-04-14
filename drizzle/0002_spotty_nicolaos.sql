@@ -1,0 +1,1 @@
+ALTER TABLE `photos` ADD CONSTRAINT `photos_categoryId_categories_id_fk` FOREIGN KEY (`categoryId`) REFERENCES `categories`(`id`) ON DELETE cascade ON UPDATE no action;

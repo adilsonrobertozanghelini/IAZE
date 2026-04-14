@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1775752905532,
+      "tag": "0000_perpetual_star_brand",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1775756714126,
+      "tag": "0001_workable_plazm",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1775762579497,
+      "tag": "0002_spotty_nicolaos",
+      "breakpoints": true
+    }
+  ]
+}
